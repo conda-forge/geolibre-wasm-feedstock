@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.10.1"
+  version: "1.11.0"
 
 package:
   name: geolibre-wasm
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/geolibre-wasm/geolibre_wasm-${{ version }}.tar.gz
-  sha256: 86bcca1f184e5b942b9511fa993647ad13864196ee8eedbcc2a966271edaeb0a
+  sha256: 190be753c502c7bc7e7981286eb8d9c5fde7ad0443335c74824df67130a7a628
 
 build:
   number: 0
